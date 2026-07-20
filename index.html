@@ -1162,6 +1162,33 @@
   .pkg-tab.active { color: var(--green); }
   .pkg-tab.active::after { width: 100%; }
 
+  .pkg-mode-row {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+  }
+  .pkg-mode {
+    padding: 0.6rem 1.3rem;
+    background: transparent;
+    border: 1px solid var(--border-soft);
+    border-radius: 2px;
+    color: var(--text-mute);
+    font-family: var(--f-mono);
+    font-size: 0.62rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+  }
+  .pkg-mode:hover { color: var(--text); }
+  .pkg-mode.active {
+    color: var(--bg-deepest);
+    background: var(--green);
+    border-color: var(--green);
+    font-weight: 500;
+  }
+
   .pkg-display {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -2314,7 +2341,7 @@
 <body>
 
 <!-- VERSION STAMP -->
-<div style="position:relative;z-index:60;background:#050505;color:#4a554a;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:0.08em;text-align:center;padding:3px 8px;">v2026-07-20.1 &middot; updated Jul 20, 2026 2:01 PM (Manila)</div>
+<div style="position:relative;z-index:60;background:#050505;color:#4a554a;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:0.08em;text-align:center;padding:3px 8px;">v2026-07-20.2 &middot; updated Jul 20, 2026 2:22 PM (Manila)</div>
 
 <!-- LOADER -->
 <div class="loader" id="loader">
@@ -2759,10 +2786,11 @@
     <div class="service" data-service>
       <div class="service-head">
         <div class="service-no">— 02 —</div>
-        <div class="service-title">1-on-1 <span class="italic">Performance Coaching</span></div>
+        <div class="service-title">1-on-1 / 1-on-2 <span class="italic">Performance Coaching</span></div>
         <div class="service-price">
           <div class="svc-per">From <span class="currency">&#8369;</span>1,300<span class="per-suffix">/ session</span></div>
           <div class="svc-total"><span class="total-label">30-session block</span><span class="currency">&#8369;</span><span class="pkg-strong">39,000</span> &middot; <span class="total-label">blocks from</span><span class="currency">&#8369;</span><span class="pkg-strong">6,800</span></div>
+          <div class="svc-total"><span class="total-label">1-on-2 from</span><span class="currency">&#8369;</span><span class="pkg-strong">2,000</span>/session per pair &middot; <span class="currency">&#8369;</span><span class="pkg-strong">1,000</span> each</div>
         </div>
         <div class="service-arrow">+</div>
       </div>
@@ -2790,6 +2818,10 @@
               &#8369;1,300/session on the 30-session program vs &#8369;1,700 on the 4-session starter.
               Serious race prep lives in the 30-session program.
               <br/><br/>
+              Training with a partner? Every block is also available <strong>1-on-2</strong> &mdash;
+              from &#8369;2,600/session per pair on the 4 down to &#8369;2,000 on the 30.
+              That's &#8369;1,000 per athlete.
+              <br/><br/>
               <a href="#packages" class="service-meta-link">View Hyrox packages &amp; pricing</a>
             </div>
           </div>
@@ -2805,6 +2837,7 @@
         <div class="service-price">
           <div class="svc-per">From <span class="currency">&#8369;</span>900<span class="per-suffix">/ session</span></div>
           <div class="svc-total"><span class="total-label">30-session block</span><span class="currency">&#8369;</span><span class="pkg-strong">27,000</span> &middot; <span class="total-label">blocks from</span><span class="currency">&#8369;</span><span class="pkg-strong">4,400</span></div>
+          <div class="svc-total"><span class="total-label">1-on-2 from</span><span class="currency">&#8369;</span><span class="pkg-strong">1,400</span>/session per pair &middot; <span class="currency">&#8369;</span><span class="pkg-strong">700</span> each</div>
         </div>
         <div class="service-arrow">+</div>
       </div>
@@ -2830,6 +2863,7 @@
               Best for athletes chasing a sub-2 half, first marathon, or trying to fix a Hyrox run that falls apart after station 4.
               Available exclusively as a block: 30, 20, 10, or 4 sessions &mdash;
               the bigger the block, the less you pay per session (&#8369;900 on the 30 vs &#8369;1,100 on the 4).
+              Also available <strong>1-on-2</strong>: &#8369;1,700 down to &#8369;1,400/session per pair &mdash; &#8369;700 per runner on the 30.
               <br/><br/>
               <a href="#run-packages" class="service-meta-link">View run packages &amp; pricing</a>
             </div>
@@ -2846,6 +2880,7 @@
         <div class="service-price">
           <div class="svc-per">From <span class="currency">&#8369;</span>1,300<span class="per-suffix">/ session</span></div>
           <div class="svc-total"><span class="total-label">30-session block</span><span class="currency">&#8369;</span><span class="pkg-strong">39,000</span> &middot; <span class="total-label">blocks from</span><span class="currency">&#8369;</span><span class="pkg-strong">6,800</span></div>
+          <div class="svc-total"><span class="total-label">1-on-2 from</span><span class="currency">&#8369;</span><span class="pkg-strong">2,000</span>/session per pair &middot; <span class="currency">&#8369;</span><span class="pkg-strong">1,000</span> each</div>
         </div>
         <div class="service-arrow">+</div>
       </div>
@@ -2874,6 +2909,7 @@
               Built to ramp into Hyrox season and peak for major races.
               Available exclusively as a block: 30, 20, 10, or 4 sessions &mdash;
               the bigger the block, the less you pay per session (&#8369;1,300 on the 30 vs &#8369;1,700 on the 4).
+              Also available <strong>1-on-2</strong>: &#8369;2,600 down to &#8369;2,000/session per pair &mdash; &#8369;1,000 per athlete on the 30.
               <br/><br/>
               <a href="#sc-packages" class="service-meta-link">View S&amp;C packages &amp; pricing</a>
             </div>
@@ -3045,11 +3081,16 @@
       <h2 class="section-title">Choose your <span class="italic">commitment.</span></h2>
     </div>
     <p class="section-aside">
-      For 1-on-1 Hyrox Performance Coaching. Every block bundles programming, sims, and add-ons that would cost more à la carte.
-      The bigger the block, the lower your per-session rate. Compare the total value against your price.
+      For 1-on-1 or 1-on-2 Hyrox Performance Coaching. Every block bundles programming, sims, and add-ons that would cost more à la carte.
+      The bigger the block, the lower your per-session rate &mdash; and training 1-on-2 with a partner splits the pair rate between you.
     </p>
   <span class="section-collapse-toggle" aria-hidden="true">+</span></div>
   <div class="section-collapse-body">
+
+  <div class="pkg-mode-row reveal">
+    <button class="pkg-mode active" data-pkgmode="solo">1-on-1</button>
+    <button class="pkg-mode" data-pkgmode="duo">1-on-2 &middot; per pair</button>
+  </div>
 
   <div class="pkg-selector reveal">
     <button class="pkg-tab active" data-pkg="full">30 · Full</button>
@@ -3102,9 +3143,15 @@
     <p class="section-aside">
       For Running Coaching — half-marathon, marathon, trail, or fixing the Hyrox run.
       Same polarized 80/20 logic. Pace anchored to actual lactate thresholds, not generic Garmin zones.
+      Available 1-on-1 or 1-on-2 &mdash; run with a partner and split the pair rate.
     </p>
   <span class="section-collapse-toggle" aria-hidden="true">+</span></div>
   <div class="section-collapse-body">
+
+  <div class="pkg-mode-row reveal">
+    <button class="pkg-mode active" data-runpkgmode="solo">1-on-1</button>
+    <button class="pkg-mode" data-runpkgmode="duo">1-on-2 &middot; per pair</button>
+  </div>
 
   <div class="pkg-selector reveal">
     <button class="pkg-tab active" data-runpkg="full">30 · Run Full</button>
@@ -3156,9 +3203,15 @@
     <p class="section-aside">
       For Hybrid Strength &amp; Conditioning. Periodized blocks so strength and endurance develop together,
       with neither stealing from the other. Anchored to a 6&ndash;12 week mesocycle plan.
+      Available 1-on-1 or 1-on-2 &mdash; lift with a partner and split the pair rate.
     </p>
   <span class="section-collapse-toggle" aria-hidden="true">+</span></div>
   <div class="section-collapse-body">
+
+  <div class="pkg-mode-row reveal">
+    <button class="pkg-mode active" data-scpkgmode="solo">1-on-1</button>
+    <button class="pkg-mode" data-scpkgmode="duo">1-on-2 &middot; per pair</button>
+  </div>
 
   <div class="pkg-selector reveal">
     <button class="pkg-tab active" data-scpkg="full">30 &middot; S&amp;C Full</button>
@@ -3381,24 +3434,52 @@
       <div class="form-field">
         <label>What you're interested in</label>
         <select name="interest">
-          <option>Hyrox Full Simulation &mdash; Solo (Open / Pro)</option>
-          <option>Hyrox Full Simulation &mdash; Doubles (team of 2)</option>
-          <option>Hyrox Full Simulation &mdash; Relay (team of 4)</option>
-          <option>30-Session Full (1-on-1 Hyrox)</option>
-          <option>20-Session Engine (1-on-1 Hyrox)</option>
-          <option>10-Session Foundation (1-on-1 Hyrox)</option>
-          <option>4-Session Starter (1-on-1 Hyrox)</option>
-          <option>30-Session Run Full</option>
-          <option>20-Session Run Engine</option>
-          <option>10-Session Run Foundation</option>
-          <option>4-Session Run Starter</option>
-          <option>30-Session S&amp;C Full</option>
-          <option>20-Session S&amp;C Engine</option>
-          <option>10-Session S&amp;C Foundation</option>
-          <option>4-Session S&amp;C Starter</option>
-          <option>Cycle-Centric Training (Female Athletes)</option>
-          <option>Lactate Threshold Test</option>
-          <option>Not sure &mdash; let's talk</option>
+          <optgroup label="Race Simulations">
+            <option>Hyrox Full Simulation &mdash; Solo (Open / Pro)</option>
+            <option>Hyrox Full Simulation &mdash; Doubles (team of 2)</option>
+            <option>Hyrox Full Simulation &mdash; Relay (team of 4)</option>
+          </optgroup>
+          <optgroup label="1-on-1 Hyrox Coaching">
+            <option>30-Session Full (1-on-1 Hyrox)</option>
+            <option>20-Session Engine (1-on-1 Hyrox)</option>
+            <option>10-Session Foundation (1-on-1 Hyrox)</option>
+            <option>4-Session Starter (1-on-1 Hyrox)</option>
+          </optgroup>
+          <optgroup label="1-on-2 Hyrox Coaching (per pair)">
+            <option>30-Session Full (1-on-2 Hyrox)</option>
+            <option>20-Session Engine (1-on-2 Hyrox)</option>
+            <option>10-Session Foundation (1-on-2 Hyrox)</option>
+            <option>4-Session Starter (1-on-2 Hyrox)</option>
+          </optgroup>
+          <optgroup label="1-on-1 Running">
+            <option>30-Session Run Full</option>
+            <option>20-Session Run Engine</option>
+            <option>10-Session Run Foundation</option>
+            <option>4-Session Run Starter</option>
+          </optgroup>
+          <optgroup label="1-on-2 Running (per pair)">
+            <option>30-Session Run Full (1-on-2)</option>
+            <option>20-Session Run Engine (1-on-2)</option>
+            <option>10-Session Run Foundation (1-on-2)</option>
+            <option>4-Session Run Starter (1-on-2)</option>
+          </optgroup>
+          <optgroup label="1-on-1 Hybrid S&amp;C">
+            <option>30-Session S&amp;C Full</option>
+            <option>20-Session S&amp;C Engine</option>
+            <option>10-Session S&amp;C Foundation</option>
+            <option>4-Session S&amp;C Starter</option>
+          </optgroup>
+          <optgroup label="1-on-2 Hybrid S&amp;C (per pair)">
+            <option>30-Session S&amp;C Full (1-on-2)</option>
+            <option>20-Session S&amp;C Engine (1-on-2)</option>
+            <option>10-Session S&amp;C Foundation (1-on-2)</option>
+            <option>4-Session S&amp;C Starter (1-on-2)</option>
+          </optgroup>
+          <optgroup label="Other">
+            <option>Cycle-Centric Training (Female Athletes)</option>
+            <option>Lactate Threshold Test</option>
+            <option>Not sure &mdash; let's talk</option>
+          </optgroup>
         </select>
       </div>
       <div class="form-field">
@@ -3611,6 +3692,87 @@
     },
   };
 
+  // 1-on-2 (partner) Hyrox packages — prices are PER PAIR, base pair rate ₱2,800/session
+  const packagesDuo = {
+    starter: {
+      name: '— 4-SESSION STARTER · 1-ON-2',
+      headline: 'For the<br/><span class="italic">beginners.</span>',
+      desc: 'The starter block for two athletes training together — pacing, breathing, station technique, side by side. One coach, two athletes, one pair rate split between you.',
+      sessions: '4 SESSIONS · ~2 WEEKS · PER PAIR',
+      price: '10,400',
+      per: '₱2,600 / session · ₱1,300 each',
+      savings: '',
+      showSavings: false,
+      showValue: true,
+      valueLines: [
+        { label: '4 pair sessions at base rate', value: '₱11,200' },
+        { label: 'Personalized 2-week programs ×2', value: '₱3,000' },
+        { label: 'Onboarding assessments ×2', value: '₱2,000' },
+      ],
+      totalValue: '₱16,200',
+      yourPrice: '₱10,400',
+      bargain: '5,800',
+    },
+    foundation: {
+      name: '— 10-SESSION FOUNDATION · 1-ON-2',
+      headline: 'Build the<br/><span class="italic">foundation together.</span>',
+      desc: 'The foundation block for a training pair — pacing, station technique, threshold zones. Opens and closes with a 60% Hyrox simulation done as a pair to benchmark both athletes.',
+      sessions: '10 SESSIONS · ~5 WEEKS · PER PAIR',
+      price: '24,000',
+      per: '₱2,400 / session · ₱1,200 each',
+      savings: '',
+      showSavings: false,
+      showValue: true,
+      valueLines: [
+        { label: '10 pair sessions at base rate', value: '₱28,000' },
+        { label: 'Personalized 5-week programs ×2', value: '₱5,000' },
+        { label: 'Opening + closing 60% sims', value: 'INCLUDED' },
+      ],
+      totalValue: '₱33,000',
+      yourPrice: '₱24,000',
+      bargain: '9,000',
+    },
+    engine: {
+      name: '— 20-SESSION ENGINE · 1-ON-2',
+      headline: 'Lock in the<br/><span class="italic">engines.</span>',
+      desc: 'The breakthrough block, as a pair. Two full cycles, mid-block recovery audit, and lactate threshold tests for BOTH athletes to anchor every zone to each physiology.',
+      sessions: '20 SESSIONS · ~10 WEEKS · PER PAIR',
+      price: '44,000',
+      per: '₱2,200 / session · ₱1,100 each',
+      savings: '',
+      showSavings: false,
+      showValue: true,
+      valueLines: [
+        { label: '20 pair sessions at base rate', value: '₱56,000' },
+        { label: 'Lactate threshold tests ×2', value: '₱9,000' },
+        { label: 'Programming + 3 sims included', value: '₱5,000' },
+      ],
+      totalValue: '₱70,000',
+      yourPrice: '₱44,000',
+      bargain: '26,000',
+    },
+    full: {
+      name: '— 30-SESSION FULL · 1-ON-2',
+      headline: 'Crowned at the<br/><span class="italic">start line, together.</span>',
+      desc: 'Full periodized race prep for a pair — built around your race date. Includes the Hyrox Full Simulation Day as Doubles, lactate tests for both athletes, race-week taper, and post-race debrief.',
+      sessions: '30 SESSIONS · 12 WEEKS · PER PAIR',
+      price: '60,000',
+      per: '₱2,000 / session · ₱1,000 each',
+      savings: '',
+      showSavings: false,
+      showValue: true,
+      valueLines: [
+        { label: '30 pair sessions at base rate', value: '₱84,000' },
+        { label: 'Hyrox Full Simulation Day — Doubles', value: '₱5,000' },
+        { label: 'Lactate tests ×2 + taper + debrief', value: '₱14,500' },
+      ],
+      totalValue: '₱103,500',
+      yourPrice: '₱60,000',
+      bargain: '43,500',
+    },
+  };
+  let pkgMode = 'solo';
+
   // ============= PACKAGE SELECTOR (RUNNING) =============
   const RUN_SINGLE_RATE = 1200;
   const runPackages = {
@@ -3692,6 +3854,87 @@
     },
   };
 
+  // 1-on-2 (partner) Run packages — prices are PER PAIR, base pair rate ₱1,800/session
+  const runPackagesDuo = {
+    starter: {
+      name: '— 4-SESSION RUN STARTER · 1-ON-2',
+      headline: 'Start with<br/><span class="italic">structure, together.</span>',
+      desc: 'For two runners starting together. Gait audits for both, cadence work, polarized 80/20 weekly plans, and a 2-week structured block of shared run sessions.',
+      sessions: '4 SESSIONS · ~2 WEEKS · PER PAIR',
+      price: '6,800',
+      per: '₱1,700 / session · ₱850 each',
+      savings: '',
+      showSavings: false,
+      showValue: true,
+      valueLines: [
+        { label: '4 pair sessions at base rate', value: '₱7,200' },
+        { label: 'Gait + cadence video analyses ×2', value: '₱2,400' },
+        { label: 'Personalized 2-week run plans ×2', value: '₱2,000' },
+      ],
+      totalValue: '₱11,600',
+      yourPrice: '₱6,800',
+      bargain: '4,800',
+    },
+    foundation: {
+      name: '— 10-SESSION RUN FOUNDATION · 1-ON-2',
+      headline: 'Build the<br/><span class="italic">aerobic base, together.</span>',
+      desc: 'A 5-week block for a running pair — Zone 2 dominance, threshold calibration for each runner, and benchmark time trials at open and close of the block.',
+      sessions: '10 SESSIONS · ~5 WEEKS · PER PAIR',
+      price: '16,000',
+      per: '₱1,600 / session · ₱800 each',
+      savings: '',
+      showSavings: false,
+      showValue: true,
+      valueLines: [
+        { label: '10 pair sessions at base rate', value: '₱18,000' },
+        { label: 'Personalized 5-week run plans ×2', value: '₱4,000' },
+        { label: 'Opening + closing time trials', value: 'INCLUDED' },
+      ],
+      totalValue: '₱22,000',
+      yourPrice: '₱16,000',
+      bargain: '6,000',
+    },
+    engine: {
+      name: '— 20-SESSION RUN ENGINE · 1-ON-2',
+      headline: 'Lock in the<br/><span class="italic">run engines.</span>',
+      desc: 'The breakthrough block for a pair. Lactate threshold tests for BOTH runners, two mesocycles with mid-block recovery audit, and threshold + VO₂ work dosed per athlete.',
+      sessions: '20 SESSIONS · ~10 WEEKS · PER PAIR',
+      price: '30,000',
+      per: '₱1,500 / session · ₱750 each',
+      savings: '',
+      showSavings: false,
+      showValue: true,
+      valueLines: [
+        { label: '20 pair sessions at base rate', value: '₱36,000' },
+        { label: 'Lactate threshold tests ×2', value: '₱9,000' },
+        { label: 'Programming + 2 race tune-ups', value: '₱4,000' },
+      ],
+      totalValue: '₱49,000',
+      yourPrice: '₱30,000',
+      bargain: '19,000',
+    },
+    full: {
+      name: '— 30-SESSION RUN FULL · 1-ON-2',
+      headline: 'Crowned at the<br/><span class="italic">finish line, together.</span>',
+      desc: 'Full periodized race prep for two runners chasing the same start line — half, full, or trail. Lactate tests for both, race-week tapers, individual pacing plans, and post-race debrief.',
+      sessions: '30 SESSIONS · 12 WEEKS · PER PAIR',
+      price: '42,000',
+      per: '₱1,400 / session · ₱700 each',
+      savings: '',
+      showSavings: false,
+      showValue: true,
+      valueLines: [
+        { label: '30 pair sessions at base rate', value: '₱54,000' },
+        { label: 'Lactate tests ×2 + race-week tapers', value: '₱11,000' },
+        { label: 'Pacing plans ×2 + debrief', value: '₱5,000' },
+      ],
+      totalValue: '₱70,000',
+      yourPrice: '₱42,000',
+      bargain: '28,000',
+    },
+  };
+  let runPkgMode = 'solo';
+
   const pkgContent = document.getElementById('pkgContent');
   const pkgPriceSide = document.getElementById('pkgPriceSide');
   const pkgValueStack = document.getElementById('pkgValueStack');
@@ -3708,7 +3951,7 @@
       // Only deactivate sibling Hyrox tabs (not run tabs)
       tab.parentElement.querySelectorAll('[data-pkg]').forEach(t => t.classList.remove('active'));
       tab.classList.add('active');
-      const data = packages[tab.dataset.pkg];
+      const data = (pkgMode === 'duo' ? packagesDuo : packages)[tab.dataset.pkg];
 
       pkgContent.classList.add('swap');
       pkgPriceSide.classList.add('swap');
@@ -3746,6 +3989,17 @@
     });
   });
 
+  // 1-on-1 / 1-on-2 mode toggle (Hyrox)
+  document.querySelectorAll('[data-pkgmode]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      if (btn.classList.contains('active')) return;
+      document.querySelectorAll('[data-pkgmode]').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      pkgMode = btn.dataset.pkgmode;
+      document.querySelector('[data-pkg].active').click();
+    });
+  });
+
   // ============= RUN PACKAGE SELECTOR =============
   const runPkgContent = document.getElementById('runPkgContent');
   const runPkgPriceSide = document.getElementById('runPkgPriceSide');
@@ -3762,7 +4016,7 @@
     tab.addEventListener('click', () => {
       tab.parentElement.querySelectorAll('[data-runpkg]').forEach(t => t.classList.remove('active'));
       tab.classList.add('active');
-      const data = runPackages[tab.dataset.runpkg];
+      const data = (runPkgMode === 'duo' ? runPackagesDuo : runPackages)[tab.dataset.runpkg];
 
       runPkgContent.classList.add('swap');
       runPkgPriceSide.classList.add('swap');
@@ -3795,6 +4049,17 @@
         runPkgContent.classList.remove('swap');
         runPkgPriceSide.classList.remove('swap');
       }, 250);
+    });
+  });
+
+  // 1-on-1 / 1-on-2 mode toggle (Run)
+  document.querySelectorAll('[data-runpkgmode]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      if (btn.classList.contains('active')) return;
+      document.querySelectorAll('[data-runpkgmode]').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      runPkgMode = btn.dataset.runpkgmode;
+      document.querySelector('[data-runpkg].active').click();
     });
   });
 
@@ -3879,6 +4144,87 @@
     },
   };
 
+  // 1-on-2 (partner) S&C packages \u2014 prices are PER PAIR, base pair rate \u20b12,800/session
+  const scPackagesDuo = {
+    starter: {
+      name: '\u2014 4-SESSION S&C STARTER \u00b7 1-ON-2',
+      headline: 'Start with the<br/><span class="italic">movement, together.</span>',
+      desc: 'Movement screens and primary-lift technique work for two athletes, plus a 2-week S&C block. For pairs new to structured strength training, or returning after a layoff.',
+      sessions: '4 SESSIONS \u00b7 ~2 WEEKS \u00b7 PER PAIR',
+      price: '10,400',
+      per: '\u20b12,600 / session \u00b7 \u20b11,300 each',
+      savings: '',
+      showSavings: false,
+      showValue: true,
+      valueLines: [
+        { label: '4 pair sessions at base rate', value: '\u20b111,200' },
+        { label: 'Movement screens + lift audits \u00d72', value: '\u20b13,000' },
+        { label: 'Personalized 2-week programs \u00d72', value: '\u20b12,000' },
+      ],
+      totalValue: '\u20b116,200',
+      yourPrice: '\u20b110,400',
+      bargain: '5,800',
+    },
+    foundation: {
+      name: '\u2014 10-SESSION S&C FOUNDATION \u00b7 1-ON-2',
+      headline: 'Build the<br/><span class="italic">base, together.</span>',
+      desc: 'A focused 5-week block for a pair. GPP, primary strength (squat / hinge / press / pull), aerobic engine building, and accessory work for each athlete\u2019s weak links.',
+      sessions: '10 SESSIONS \u00b7 ~5 WEEKS \u00b7 PER PAIR',
+      price: '24,000',
+      per: '\u20b12,400 / session \u00b7 \u20b11,200 each',
+      savings: '',
+      showSavings: false,
+      showValue: true,
+      valueLines: [
+        { label: '10 pair sessions at base rate', value: '\u20b128,000' },
+        { label: 'Personalized 5-week programs \u00d72', value: '\u20b15,000' },
+        { label: 'Mid-block movement re-checks', value: 'INCLUDED' },
+      ],
+      totalValue: '\u20b133,000',
+      yourPrice: '\u20b124,000',
+      bargain: '9,000',
+    },
+    engine: {
+      name: '\u2014 20-SESSION S&C ENGINE \u00b7 1-ON-2',
+      headline: 'Lock in the<br/><span class="italic">engines.</span>',
+      desc: 'Two mesocycles for a training pair. Applied strength under fatigue, race-specific conditioning, lactate threshold tests for BOTH athletes, and mid-block recovery audit.',
+      sessions: '20 SESSIONS \u00b7 ~10 WEEKS \u00b7 PER PAIR',
+      price: '44,000',
+      per: '\u20b12,200 / session \u00b7 \u20b11,100 each',
+      savings: '',
+      showSavings: false,
+      showValue: true,
+      valueLines: [
+        { label: '20 pair sessions at base rate', value: '\u20b156,000' },
+        { label: 'Lactate threshold tests \u00d72', value: '\u20b19,000' },
+        { label: 'Programming + accessories', value: '\u20b15,000' },
+      ],
+      totalValue: '\u20b170,000',
+      yourPrice: '\u20b144,000',
+      bargain: '26,000',
+    },
+    full: {
+      name: '\u2014 30-SESSION S&C FULL \u00b7 1-ON-2',
+      headline: 'Crowned at the<br/><span class="italic">peak, together.</span>',
+      desc: 'Full periodized race prep for a pair, built around your Hyrox or DEKA calendar. Three mesocycles, peak strength block, lactate tests for both, race-week taper, and post-race debrief.',
+      sessions: '30 SESSIONS \u00b7 12 WEEKS \u00b7 PER PAIR',
+      price: '60,000',
+      per: '\u20b12,000 / session \u00b7 \u20b11,000 each',
+      savings: '',
+      showSavings: false,
+      showValue: true,
+      valueLines: [
+        { label: '30 pair sessions at base rate', value: '\u20b184,000' },
+        { label: 'Lactate tests \u00d72 + race-week taper', value: '\u20b111,000' },
+        { label: 'Programming + Hyrox-specific peaking', value: '\u20b18,000' },
+      ],
+      totalValue: '\u20b1103,000',
+      yourPrice: '\u20b160,000',
+      bargain: '43,000',
+    },
+  };
+  let scPkgMode = 'solo';
+
   const scPkgContent = document.getElementById('scPkgContent');
   const scPkgPriceSide = document.getElementById('scPkgPriceSide');
   const scPkgValueStack = document.getElementById('scPkgValueStack');
@@ -3894,7 +4240,7 @@
     tab.addEventListener('click', () => {
       tab.parentElement.querySelectorAll('[data-scpkg]').forEach(t => t.classList.remove('active'));
       tab.classList.add('active');
-      const data = scPackages[tab.dataset.scpkg];
+      const data = (scPkgMode === 'duo' ? scPackagesDuo : scPackages)[tab.dataset.scpkg];
 
       scPkgContent.classList.add('swap');
       scPkgPriceSide.classList.add('swap');
@@ -3927,6 +4273,17 @@
         scPkgContent.classList.remove('swap');
         scPkgPriceSide.classList.remove('swap');
       }, 250);
+    });
+  });
+
+  // 1-on-1 / 1-on-2 mode toggle (S&C)
+  document.querySelectorAll('[data-scpkgmode]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      if (btn.classList.contains('active')) return;
+      document.querySelectorAll('[data-scpkgmode]').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      scPkgMode = btn.dataset.scpkgmode;
+      document.querySelector('[data-scpkg].active').click();
     });
   });
 
